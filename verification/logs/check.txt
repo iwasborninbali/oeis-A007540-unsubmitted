@@ -1,0 +1,6 @@
+# 2026-11-29T01:50:26Z python3 verification/check.py 3000 (run at guide-home)
+odd primes below 3000: 429; Lerch's formula (3) holds for each
+primes with S(p) = p - 1 (mod p^2): [5, 13, 563]
+Wilson primes found directly:       [5, 13, 563]
+PASS
+exit 0
