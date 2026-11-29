@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A007540](https://oeis.org/A007540), the Ordowski-Resta power-sum line is Lerch's formula (1905), stated in Sondow's linked paper: **verified** (2026-11-29: repository made; source read, derivation written, numerical control (29 Nov 2026 WITA)). Certificate: complete.
+- [A007540](https://oeis.org/A007540), the Ordowski-Resta power-sum line is Lerch's formula (1905), stated in Sondow's linked paper: **not-for-oeis** (2026-11-29: 29 Nov 2026: literature search (LITERATURE-SEARCH.md), verdict known-present: Lerch's congruence (1905) is stated as a theorem in A197632 and A308963 and proved in A197630; A007540's line is a stale label. Nothing is submitted). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
