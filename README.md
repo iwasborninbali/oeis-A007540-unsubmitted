@@ -8,6 +8,11 @@
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
 
+## Outcome of the literature search (29 Nov 2026)
+
+**Nothing is submitted from this repository.** The search found that the OEIS already states the congruence as a theorem
+(A197632, A308963) and proves it (A197630); see [PRIOR-ART.md](PRIOR-ART.md). The repository stays as the record of the check.
+
 ## Definition
 
 A007540 lists the Wilson primes: primes p with (p-1)! == -1 (mod p^2). The known terms are 5, 13, 563.
