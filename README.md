@@ -1,7 +1,7 @@
 # OEIS A007540: the power-sum criterion for Wilson primes is Lerch's formula (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 1 Dec 2026).
+**OEIS status: not submitted** (lab registry, 2 Dec 2026).
 
 - [A007540](https://oeis.org/A007540), the Ordowski-Resta power-sum line is Lerch's formula (1905), stated in Sondow's linked paper: **not-for-oeis** (2026-11-29: 29 Nov 2026: literature search (LITERATURE-SEARCH.md), verdict known-present: Lerch's congruence (1905) is stated as a theorem in A197632 and A308963 and proved in A197630; A007540's line is a stale label. Nothing is submitted). Certificate: complete.
 
